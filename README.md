@@ -1,6 +1,6 @@
 **Hello! I'm Amina — welcome to my GitHub profile!**
 
-I'm a Computer & Information Science student at the University of Michigan–Dearborn, specializing in AI pipelines, agentic systems, and the Azure/Microsoft ecosystem. I build end-to-end AI products — from local LLM agents and RAG pipelines to Azure AD automation and enterprise Power Apps — and I care about clean architecture, clear documentation, and projects that actually run.
+I'm a Computer & Information Science student at the University of Michigan–Dearborn, specializing in AI pipelines, agentic systems, and the Azure/Microsoft ecosystem. I build end-to-end AI products — from local LLM agents and RAG pipelines to Azure AD automation and Power Apps — and I care about clean architecture, clear documentation, and projects that actually run.
 
 🌐 **[Portfolio Website](https://aminabk99.github.io)**
 
@@ -13,14 +13,14 @@ I'm a Computer & Information Science student at the University of Michigan–Dea
     <td width="50%">
       <b>AzureAutoFix</b><br/>
       <sub>
-        Agentic Azure AD error resolution system. Detects AADSTS error codes via a Chrome extension, classifies them using a from-scratch PyTorch transformer trained on an AD error taxonomy, and resolves admin-level issues automatically via the MS Graph API — in under 10 seconds. Deployed on Railway.
+        Azure AD sign-in error helper. Looks up AADSTS error codes, searches a 350-code catalog when a code is outside the curated set, and says so when it isn't sure. Then it shows the steps, calls the MS Graph API for the fixes it can make, or drafts an escalation email.
       </sub><br/><br/>
       <sub><b>Python · PyTorch · FastAPI · MS Graph API · Docker · Azure AD</b></sub>
     </td>
     <td width="50%">
-      <b>DocMind</b><br/>
+      <b>M365Mind</b><br/>
       <sub>
-        Fully local RAG document intelligence app. Upload PDFs, ask natural-language questions, get cited answers with confidence scores. Built on LlamaIndex for ingestion, ChromaDB for vector storage, Ollama for embeddings and LLM inference — no API keys, no cloud, no cost. Containerized with Docker Compose.
+        Local search over Microsoft 365 governance policies. Ask a question and get the matching policies back with citations. Combines vector and keyword search, reranks with a cross-encoder, and offers an optional local-LLM summary. No policy content leaves your machine.
       </sub><br/><br/>
       <sub><b>Python · FastAPI · LlamaIndex · ChromaDB · Ollama · Docker</b></sub>
     </td>
@@ -36,25 +36,25 @@ I'm a Computer & Information Science student at the University of Michigan–Dea
     <td width="50%">
       <b>Local LLM Coding Agent</b><br/>
       <sub>
-        A fully local AI coding agent that autonomously writes, reads, and executes files via a structured JSON action loop (up to 20 steps). Handles malformed LLM output via a JSON recovery fallback. Exposed through a FastAPI /chat endpoint with session memory and a dark-themed web UI.
+        A local AI coding agent that writes and reads files and runs commands via a structured JSON action loop (up to 20 steps). Handles malformed LLM output via a JSON recovery fallback. Exposed through a FastAPI /chat endpoint with session memory and a dark-themed web UI.
       </sub><br/><br/>
       <sub><b>Python · FastAPI · Ollama · Agentic AI</b></sub>
     </td>
   </tr>
   <tr>
     <td width="50%">
-      <b>Enterprise Expense Tracker</b><br/>
+      <b>Expense Tracker</b><br/>
       <sub>
-        A 5-screen enterprise canvas app built on Microsoft Power Apps with a Dataverse backend. Integrates Office 365 user identity for per-user data filtering, live spend dashboards, and monthly trend charts. Features a global theming system (Default, Dark, High Contrast) driven by a single URL parameter.
+        A canvas app built on Microsoft Power Apps with a Dataverse backend. Integrates Office 365 user identity for per-user data filtering, live spend dashboards, and monthly trend charts. Features a global theming system (Default, Dark, High Contrast) driven by a single URL parameter.
       </sub><br/><br/>
       <sub><b>Power Apps · Dataverse · PowerFx · Office 365</b></sub>
     </td>
     <td width="50%">
       <b>AI Credential Detector</b><br/>
       <sub>
-        Detects credential stuffing attacks using ML. Trains on authentication logs and engineers features from IP request frequency, retry patterns, and timing metrics to distinguish automated bots from human logins. Ships with a FastAPI web app for real-time inference.
+        Detects credential stuffing in simulated login traffic using per-IP attempt counts, failure rates, and bursts. Compares three ML models and a rule baseline, and shows why the threshold matters more than the model. Includes a Streamlit UI.
       </sub><br/><br/>
-      <sub><b>Python · Machine Learning · FastAPI · Security Analytics</b></sub>
+      <sub><b>Python · Machine Learning · Streamlit · Security Analytics</b></sub>
     </td>
   </tr>
   <tr>
