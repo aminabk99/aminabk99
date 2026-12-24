@@ -11,27 +11,27 @@ I'm a Computer & Information Science student at the University of Michigan–Dea
 <table>
   <tr>
     <td width="50%">
+      <b><a href="https://github.com/aminabk99/SentinelCodeAI">SentinelCodeAI</a></b> · v1 released<br/>
+      <sub>
+        Reviews GitHub pull requests with an open model that runs inside your own GitHub Actions job. One file to install, no server, no API key. In testing it described 20 of 24 planted bugs and 21 of 34 real ones from open-source projects. It tends to miss bugs that need reasoning about logic, and it flagged 10 of 58 correct changes as high severity, so by default only critical findings, or an incomplete review, fail the check. <a href="https://github.com/aminabk99/SentinelCodeAI/pull/2">See a review</a>.
+      </sub><br/><br/>
+      <sub><b>Python · GitHub Actions · Ollama · qwen2.5-coder</b></sub>
+    </td>
+    <td width="50%">
       <b>AzureAutoFix</b><br/>
       <sub>
         Azure AD sign-in error helper. Looks up AADSTS error codes, searches a 350-code catalog when a code is outside the curated set, and says so when it isn't sure. Then it shows the steps, calls the MS Graph API for the fixes it can make, or drafts an escalation email.
       </sub><br/><br/>
       <sub><b>Python · PyTorch · FastAPI · MS Graph API · Docker · Azure AD</b></sub>
     </td>
+  </tr>
+  <tr>
     <td width="50%">
       <b>M365Mind</b><br/>
       <sub>
         Local search over Microsoft 365 governance policies. Ask a question and get the matching policies back with citations. Combines vector and keyword search, reranks with a cross-encoder, and offers an optional local-LLM summary. No policy content leaves your machine.
       </sub><br/><br/>
       <sub><b>Python · FastAPI · LlamaIndex · ChromaDB · Ollama · Docker</b></sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%">
-      <b>SentinelCodeAI</b><br/>
-      <sub>
-        Automated GitHub PR review bot powered by a locally-hosted LLM. Listens for pull request webhooks, verifies HMAC-SHA256 signatures, fetches diffs, and posts structured AI reviews covering bugs, security issues, performance, and suggestions — zero cloud API cost.
-      </sub><br/><br/>
-      <sub><b>Python · FastAPI · Ollama · GitHub App API · RSA JWT</b></sub>
     </td>
     <td width="50%">
       <b>Local LLM Coding Agent</b><br/>
