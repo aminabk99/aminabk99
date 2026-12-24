@@ -45,7 +45,7 @@ I'm a Computer & Information Science student at the University of Michigan–Dea
     <td width="50%">
       <b>Expense Tracker</b><br/>
       <sub>
-        A canvas app built on Microsoft Power Apps with a Dataverse backend. Integrates Office 365 user identity for per-user data filtering, live spend dashboards, and monthly trend charts. Features a global theming system (Default, Dark, High Contrast) driven by a single URL parameter.
+        A past project, no longer running: a canvas app built on Microsoft Power Apps with a Dataverse backend. Integrates Office 365 user identity for per-user data filtering, live spend dashboards, and monthly trend charts. Features a global theming system (Default, Dark, High Contrast) driven by a single URL parameter.
       </sub><br/><br/>
       <sub><b>Power Apps · Dataverse · PowerFx · Office 365</b></sub>
     </td>
